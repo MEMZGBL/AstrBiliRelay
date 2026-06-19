@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.log
+*.zip
+.env
+local_config.json
+secrets.json
+*.bak*
+dist/
+build/
+*.lnk

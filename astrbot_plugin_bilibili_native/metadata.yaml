@@ -1,0 +1,8 @@
+name: astrbot_plugin_bilibili_native
+display_name: Bilibili Native Adapter
+author: memzg
+description: Native AstrBot platform adapter for Bilibili private messages. No third-party adapter dependency.
+short_desc: Native Bilibili private message adapter for AstrBot.
+version: 0.1.0
+repo: https://github.com/YOUR_NAME/astrbot-bilibili-control
+astrbot_version: ">=4.23.6"
