@@ -1,4 +1,4 @@
-# AstrBot Bilibili Native Control
+# AstrBiliRelay
 
 一个从零实现的 AstrBot Bilibili 私信接入项目，包含：
 
@@ -6,9 +6,8 @@
 - 原生 Bilibili 私信 HTTP 客户端
 - WBI 参数签名实现
 - Windows 桌面启用/关闭控制器
-- 安装、重启和 GitHub 上传脚本
 
-本项目不依赖任何现成的 Bilibili AstrBot 适配器，也不会下载第三方适配器源码。
+本项目不依赖任何现成的 Bilibili AstrBot 适配器，也不会下载第三方适配器源码
 
 ## 功能
 
@@ -95,7 +94,7 @@ powershell -ExecutionPolicy Bypass -File .\scripts\restart_astrbot_backend.ps1
 ## 项目结构
 
 ```text
-astrbot-bilibili-control/
+AstrBiliRelay/
   astrbot_plugin_bilibili_native/
     bilibili_client.py
     bilibili_event.py
@@ -124,34 +123,10 @@ Bilibili 侧实现：
 
 ## 安全注意事项
 
-- 不要提交 `SESSDATA`、`bili_jct`、LLM API Key 或 AstrBot `cmd_config.json`
 - Cookie 泄露后可能导致账号被他人登录
 - 建议使用单独 Bilibili 账号测试
 - 自动回复可能触发平台风控，请控制频率和内容
 
-## 上传到 GitHub
-
-```powershell
-git init
-git add .
-git commit -m "Initial native Bilibili adapter"
-git branch -M main
-git remote add origin https://github.com/YOUR_NAME/astrbot-bilibili-control.git
-git push -u origin main
-```
-
-如果 `git commit` 提示没有用户名和邮箱，先在本仓库设置：
-
-```powershell
-git config user.name "YOUR_NAME"
-git config user.email "YOUR_EMAIL@example.com"
-```
-
-上传前建议再扫一遍敏感信息：
-
-```powershell
-rg -n "SESSDATA|bili_jct|sk-|api[_-]?key|token|secret" .
-```
 
 ## License
 
